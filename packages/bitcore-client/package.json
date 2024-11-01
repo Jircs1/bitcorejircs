@@ -26,7 +26,7 @@
     "bitcore-mnemonic": "^10.0.28",
     "commander": "11.1.0",
     "crypto-wallet-core": "^10.0.30",
-    "elliptic": "^6.5.3",
+    "elliptic": "^6.6.0",
     "ethers": "5.7.1",
     "level-js": "4.0.2",
     "leveldown": "6.1.1",
