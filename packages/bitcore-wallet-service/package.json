@@ -60,7 +60,7 @@
     "json-stable-stringify": "1.0.1",
     "lodash": "4.17.19",
     "moment": "2.29.4",
-    "mongodb": "3.5.9",
+    "mongodb": "7.9.0",
     "moralis": "2.25.1",
     "mustache": "2.3.2",
     "nodemailer": "5.1.1",
